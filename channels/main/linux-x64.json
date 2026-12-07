@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "platform": "linux-x64",
-  "build": 16,
-  "commit": "99c0ac6d8b5551547992a8f22a7fd9860e4ab40e",
-  "date": "2026-12-01T10:21:05Z",
-  "protocol": 17,
+  "build": 20,
+  "commit": "75007f6f11bf995e8bfb4e3adf4aea6b58834a55",
+  "date": "2026-12-07T21:55:20Z",
+  "protocol": 22,
   "game": {
-    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b16-linux-x64/nothea-linux-x64.zip",
-    "size": 102725485,
-    "sha256": "e6954a38541c448454356a6cf2a3580824efc72e122c3f2a73ee0f1cd8ee0fd5",
+    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b20-linux-x64/nothea-linux-x64.zip",
+    "size": 118178301,
+    "sha256": "61d2b8d044763a38c1861c5c13646e12c1d765e97a3434e269118c179245f865",
     "exe": "voxel_game"
   },
   "launcher": {
@@ -16,8 +16,5 @@
     "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/launcher-v0.2.0/nothea-launcher-linux-x64",
     "size": 8153880,
     "sha256": "cfbdd3a6315ec3b6974607aea563f6f75fbbf404e8835d1b5c82d450b6ebb438"
-  },
-  "notes": [
-    "Tree crowns now wear a ragged fringe of leaves that hangs past the blocks."
-  ]
+  }
 }
