@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "platform": "windows-x64",
-  "build": 24,
-  "commit": "51df80d12378f72428f265ccbacfebe834b4d14d",
-  "date": "2026-12-12T04:16:03Z",
-  "protocol": 23,
+  "build": 26,
+  "commit": "cb19510ac72eb35f0977dfc82f2bf6b0ac3b8b52",
+  "date": "2026-12-13T02:26:12Z",
+  "protocol": 25,
   "game": {
-    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b24-windows-x64/nothea-windows-x64.zip",
-    "size": 104335892,
-    "sha256": "70ba1d6ffd1723e8791ef56a53546ea9c171027f8839d2eb26049f4ceed5c2dc",
+    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b26-windows-x64/nothea-windows-x64.zip",
+    "size": 87579292,
+    "sha256": "9b3acbb146af7c8ee75564e9436732a541e43bed39d5862be74b398637ff4578",
     "exe": "voxel_game.exe"
   },
   "launcher": {
-    "version": "0.3.0",
-    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/launcher-v0.3.0/NotheaLauncher-windows-x64.exe",
-    "size": 8035328,
-    "sha256": "d0ecef705f7919a4d3b1fd85437c3376fb67072acdfb879b079a71394439e48d"
+    "version": "0.6.0",
+    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/launcher-v0.6.0/NotheaLauncher-windows-x64.exe",
+    "size": 8021504,
+    "sha256": "1b00e4da2a48a805e2ce35033543c68fe5972dc6ac1d55befe2cd7d1f9565ce2"
   }
 }
