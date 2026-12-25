@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "platform": "macos-arm64",
-  "build": 36,
-  "commit": "5a93992cbed85ce1a693551bfd415dd8b7c3d8c1",
-  "date": "2026-12-25T06:36:49Z",
+  "build": 37,
+  "commit": "f81d0b33023e81c33bfbad08613ecf372b314bdf",
+  "date": "2026-12-25T07:40:59Z",
   "protocol": 52,
   "game": {
-    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b36-macos-arm64/nothea-macos-arm64.zip",
-    "size": 135530340,
-    "sha256": "91df0ed5a3865918558a0b44aed7b0bebf739f20da40eb07d828abef8f194d1c",
+    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b37-macos-arm64/nothea-macos-arm64.zip",
+    "size": 135553576,
+    "sha256": "ef36c738e46b5f9b9f2dcbd64a2e1f7dc5254d10d9d6a0c70aa3ce709b2ea69f",
     "exe": "voxel_game"
   },
   "launcher": {
