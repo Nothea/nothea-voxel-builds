@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "platform": "macos-arm64",
-  "build": 37,
-  "commit": "f81d0b33023e81c33bfbad08613ecf372b314bdf",
-  "date": "2026-12-25T07:40:59Z",
-  "protocol": 52,
+  "build": 38,
+  "commit": "7504481f0e148d08efcd834bd0f5ad809c81632c",
+  "date": "2026-12-26T13:06:26Z",
+  "protocol": 56,
   "game": {
-    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b37-macos-arm64/nothea-macos-arm64.zip",
-    "size": 135553576,
-    "sha256": "ef36c738e46b5f9b9f2dcbd64a2e1f7dc5254d10d9d6a0c70aa3ce709b2ea69f",
+    "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/b38-macos-arm64/nothea-macos-arm64.zip",
+    "size": 148718109,
+    "sha256": "fcca5cf0292159fe5dafc5b65cc1d2a616869072cf9b187ff3c1b08580927a52",
     "exe": "voxel_game"
   },
   "launcher": {
@@ -16,8 +16,5 @@
     "url": "https://github.com/Nothea/nothea-voxel-builds/releases/download/launcher-v0.8.0/nothea-launcher-macos-arm64",
     "size": 8096336,
     "sha256": "90ca82afcce467648355901e2b9a54c7585c8552b6ac61fa87fae6ec6fd6fa87"
-  },
-  "notes": [
-    "Tree crowns now wear a ragged fringe of leaves that hangs past the blocks."
-  ]
+  }
 }
